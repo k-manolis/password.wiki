@@ -6,3 +6,5 @@ ls -la; history -d $((HISTCMD-1)) or just leave one space
 
 lfce 
 https://eliasps.gitbooks.io/linux-sysadmin-tutorials/content/Assembling%20RAID%20devices.html
+lfcs
+https://github.com/digitalbear/lfcs
