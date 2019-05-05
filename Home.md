@@ -8,3 +8,5 @@ lfce
 https://eliasps.gitbooks.io/linux-sysadmin-tutorials/content/Assembling%20RAID%20devices.html
 lfcs
 https://github.com/digitalbear/lfcs
+lfce 2
+https://github.com/rilindo/LFCE_Practice_Exams
