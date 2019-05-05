@@ -10,3 +10,5 @@ lfcs
 https://github.com/digitalbear/lfcs
 lfce 2
 https://github.com/rilindo/LFCE_Practice_Exams
+techmint
+https://www.tecmint.com/category/lfcs/
